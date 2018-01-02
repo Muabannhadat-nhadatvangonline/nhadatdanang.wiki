@@ -1,7 +1,8 @@
 Hình thức mua bán nhà đất bằng giấy viết tay, mặc dù chịu nhiều giới hạn về giá trị pháp lý nhưng lại được nhiều người quan tâm và lựa chọn vì sự tiên lợi cũng như họ dễ dàng thấy được món hời trước mắt mà quên mất đi những rủi ro có thể xảy ra về sau. Thực chất, hình thức mua bán nhà đất bằng giấy viết tay này được hiểu là việc chuyển nhượng nhà chỉ do duy nhất bên mua và bên bán ký với nhau mà không qua bất kỳ sự xác nhận nào của bất kỳ cơ quan có thẩm quyền hay cơ quan công chứng nào khác.
-![Mua bán nhà đất 2018](https://imgur.com/a/xMKZw)
+
 Chính vì hình thức chuyển nhượng như vậy nên sẽ hình thành rất nhiều rủi ro cho người mua, nhiều trường hợp đến lúc xây dựng thì lại xảy ra tranh chấp với người bán, thậm chí có thể khiến họ mất luôn khoản tiền đã giao dịch nhưng vẫn không được người bán sang tên. Quy cho cùng, trong những trường hợp này người thiệt hại nhiều nhất vẫn là người mua.
-**## Những rủi ro mà người mua nhà bằng giấy viết tay có thể gặp phải**
+
+* Những rủi ro mà người mua nhà bằng giấy viết tay có thể gặp phải
 - Bất kỳ ai cũng có lòng tham và những người bán nhà cũng vậy. Một khi lòng tham của họ đã nổi lên thì người mua cũng đành cắn răng cam chịu. Khi giá nhà đất tăng lên cao, người bán có thể vì lòng tham của họ mà đòi hủy hợp đồng. Nếu người mua nhất quyết kiện ra tòa thì họ vẫn phải là người chịu thiệt thòi hơn vì trên pháp lý, những giấy tờ của người mua không hề có giá trị.
 - May mắn hơn với những ai đã được chuyển nhượng và được chuyển vào nhà ở. Tuy nhiên, khó khăn khác lại đến với họ khi mà mọi hoạt động cải tạo, sửa chữa không được cấp phép thực hiện. 
 Cũng vì là giấy viết tay nên người mua sẽ không được cấp giấy chứng nhận quyền sở hữu nên việc thế chấp vay vốn ngân hàng cũng là điều không thể. Vì một lý do nào đó mà họ muốn chuyển nhượng nhà thì điều này lại càng khó khăn hơn. 
