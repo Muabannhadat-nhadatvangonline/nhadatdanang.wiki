@@ -1,4 +1,5 @@
-Làm thế nào hạn chế rủi ro khi mua nhà bằng giấy viết tay - nhadatvangonline.com
+## Làm thế nào hạn chế rủi ro khi mua nhà bằng giấy viết tay - nhadatvangonline.com
+
 Hình thức mua bán nhà đất bằng giấy viết tay, mặc dù chịu nhiều giới hạn về giá trị pháp lý nhưng lại được nhiều người quan tâm và lựa chọn vì sự tiên lợi cũng như họ dễ dàng thấy được món hời trước mắt mà quên mất đi những rủi ro có thể xảy ra về sau. Thực chất, hình thức mua bán nhà đất bằng giấy viết tay này được hiểu là việc chuyển nhượng nhà chỉ do duy nhất bên mua và bên bán ký với nhau mà không qua bất kỳ sự xác nhận nào của bất kỳ cơ quan có thẩm quyền hay cơ quan công chứng nào khác.
 
 Chính vì hình thức chuyển nhượng như vậy nên sẽ hình thành rất nhiều rủi ro cho người mua, nhiều trường hợp đến lúc xây dựng thì lại xảy ra tranh chấp với người bán, thậm chí có thể khiến họ mất luôn khoản tiền đã giao dịch nhưng vẫn không được người bán sang tên. Quy cho cùng, trong những trường hợp này người thiệt hại nhiều nhất vẫn là người mua.
