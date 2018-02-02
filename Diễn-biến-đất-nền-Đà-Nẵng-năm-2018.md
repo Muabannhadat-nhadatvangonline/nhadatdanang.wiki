@@ -24,9 +24,15 @@ Ngoài nhữn dự đoán thuận lợi về đất nền Đà Nẵng trong năm
 >>>>>>Xem thêm: [Kinh nghiệm đầu tư đất nền Đà Nẵng 2018](https://nhadatvangonline.com/kinh-nghiem-dau-tu-dat-nen-da-nang-2018/)
 
 Kiên Nguyễn — Tư vấn BĐS Đà Nẵng
+
 Email: [nhadatvangonline@gmail.com](nhadatvangonline@gmail.com)
+
 [Website: https://nhadatvangonline.com/](https://nhadatvangonline.com/)
+
 [Fanpage: nhà đất Đà Nẵng giá rẻ](https://www.facebook.com/BDSGiaReTaiDaNang/)
+
 [Business site: Nhà đất vàng Online](http://batdongsandanang.business.site/)
+
 [Linkedin Nhà đất vàng Online](https://www.linkedin.com/company/nh%C3%A0-%C4%91%E1%BA%A5t-v%C3%A0ng-online/)
+
 [Medium: Nhà đất Đà Nẵng giá rẻ](https://medium.com/@batdongsandn)
