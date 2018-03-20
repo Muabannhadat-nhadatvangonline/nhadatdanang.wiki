@@ -1,4 +1,4 @@
-Nằm tại cửa ngõ giao thoa giữa Đà Nẵng – Quảng Nam, dự án DRG Complex City đang cực kỳ thu hút sự quan tâm của không chỉ giới đầu tư mà cả khách dân sinh bởi mức giá cực kỳ bình dân cho một khu đô thị đẳng cấp. Đây là dự án đất nền Quảng Nam tọa lạc trong khuôn viên hơn 14,5 ha thuộc phường Điện Thắng Trung, thị xã Điện Bàn.
+**Nằm tại cửa ngõ giao thoa giữa Đà Nẵng – Quảng Nam, dự án DRG Complex City đang cực kỳ thu hút sự quan tâm của không chỉ giới đầu tư mà cả khách dân sinh bởi mức giá cực kỳ bình dân cho một khu đô thị đẳng cấp. Đây là dự án đất nền Quảng Nam tọa lạc trong khuôn viên hơn 14,5 ha thuộc phường Điện Thắng Trung, thị xã Điện Bàn.**
 
 ## TỔNG QUAN DỰ ÁN
 
@@ -137,3 +137,5 @@ PTTT3: Chiết khấu : 1%
 Đợt 7: thanh toán đủ 100% giá trị sản phẩm khi nhận thông báo công chứng chuyển nhượng
 
 Nằm trong phân khúc bất động sản Quảng Nam giá siêu rẻ “siêu hot” đầu năm 2018, dự án DRG Complex City được giới đầu tư đánh giá cực kỳ cao bởi tiềm năng sinh lời cũng như khả năng đáp ứng ngay nhu cầu an sinh của đại đa số khách hàng có mức thu nhập tầm trung và thấp.
+
+----->>>> [Thông tin về dự án DRG Complex City Quảng Nam](https://nhadatvangonline.com/du-an-drg-complex-city/)
