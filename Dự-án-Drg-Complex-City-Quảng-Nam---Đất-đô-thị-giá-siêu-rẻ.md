@@ -139,3 +139,5 @@ PTTT3: Chiết khấu : 1%
 Nằm trong phân khúc bất động sản Quảng Nam giá siêu rẻ “siêu hot” đầu năm 2018, dự án DRG Complex City được giới đầu tư đánh giá cực kỳ cao bởi tiềm năng sinh lời cũng như khả năng đáp ứng ngay nhu cầu an sinh của đại đa số khách hàng có mức thu nhập tầm trung và thấp.
 
 ----->>>> [Thông tin về dự án DRG Complex City Quảng Nam](https://nhadatvangonline.com/du-an-drg-complex-city/)
+
+Xem thêm: [Nhà đất Đà Nẵng giá rẻ](https://medium.com/@batdongsandn)
