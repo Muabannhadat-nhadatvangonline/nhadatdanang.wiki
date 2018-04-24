@@ -6,7 +6,7 @@ Bài viết sẽ đưa ra các lý giải một cách khách quan nhất về vi
 
 Mỗi hình thức lựa chọn trên đều co ưu và nhược điểm riêng, bạn cần hiểu rõ các ưu, nhược điểm này thật chi tiết.
 
-Mua nhà xây sẵn
+## Mua nhà xây sẵn
 
 Lợi ích dễ dàng thấy nhất của hình thức mua nhà xây sẵn này chính là sự tiện lợi và nhanh chóng. Bạn chỉ cần lựa chọn căn nhà phù hợp và dọn vào đó ở. Nếu không ưng ý chỗ nào đó, chỉ cần gọi thợ về sửa vài ba hôm là mọi thứ đã gần như hoàn tất. Mọi thứ sẽ đơn giản và nhàn hạ hơn việc mua đất rồi xây nhà rất nhiều.
 
@@ -20,7 +20,7 @@ Bạn sẽ phải lo lắng, không biết WC có được chống thấm ổn k
 
 Điều này lại đè nặng trên vai bạn, khiến bạn cần phải thật cẩn thận và kỹ lưỡng khi tiến hành xem kết cấu ngôi nhà. Đó là còn chưa kể bạn mua nhà mùa nắng thì mọi thứ vô cùng tốt đẹp. Nhưng khi mùa mưa về thì bắt đầu mới xảy ra đủ các sự cố như thấm dột…
 
-Mua đất rồi mới xây nhà
+## Mua đất rồi mới xây nhà
 
 Tuy phương pháp này có phần phức tạp hơn phương pháp mua nhà xây sẵn nhưng sẽ giúp bạn có thể lựa chọn một mảnh đất ưng ý và thuận tiện cho việc đi lại của bạn cũng như việc sinh hoạt của tất cả các thành viên trong nhà. Hơn nữa bạn có thể xây cho mình ngôi nhà ưng ý nhất có thể, làm theo những gì bạn nghĩ và những gì bạn muốn.
 
