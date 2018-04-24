@@ -1,6 +1,8 @@
 Bãi tắm Sơn Thủy Đà Nẵng thuộc tuyến đường Võ Nguyên Giáp vốn nổi tiếng là nơi có bãi tắm đẹp với làn nước trong xanh và bãi cát dài trắng mịn màng. Đây là nơi được chọn làm điểm dừng chân và lui tới của du khách cả trong và ngoài nước. Chính vì vậy mà nhà đất tại đây luôn có sức hấp dẫn đặc biệt với khách hàng và các nhà đầu tư. Bài viết này Nhà đất vàng Online sẽ giúp bạn khám phá thị trường nhà đất khu vực này.
+
 ![](https://nhadatvangonline.com/wp-content/uploads/2018/01/bai-tam-son-thuy-da-nang-nhadatvangonline-com-3.jpg)
-Vị trí đắc địa của khu vực bãi tắm Sơn Thủy Đà Nẵng
+
+## Vị trí đắc địa của khu vực bãi tắm Sơn Thủy Đà Nẵng
 
 Không phải ngẫn nhiên mà bất kỳ chủ đầu tư hay khách hàng nào cũng đều ao ước được sở hữu cho riêng những những tài sản bất động sản tài đây. Nguyên nhân chủ yếu phụ thuộc và vị trí quá tuyệt vời của bãi tắm Sơn Thủy:
 
@@ -16,7 +18,7 @@ Nằm ngay các resort 5 sao lớn của thành phố như Vinpearl Đà Nẵng 
 
 Với vị trí cực kỳ đặc biệt như vậy hiện nay giá nhà đất bãi tắm Sơn Thủy Đà Nẵng có thể nói vẫn còn khá mềm so với các khu vực ven biển khác như của Đà Nẵng như Mỹ Khê, Bắc Mỹ An… Bên cạnh đó, bãi biển lại nằm trong kế hoạch phát triển của thành phố về phía Nam. Do đó, tiềm năng tăng trưởng trong tương lai tại đây là cực kỳ lớn.
 
-Tổng quan về nhà đất và giá đất bãi tắm Sơn Thủy Đà Nẵng
+## Tổng quan về nhà đất và giá đất bãi tắm Sơn Thủy Đà Nẵng
 
 Nhà đất bãi tắm Sơn Thủy Đà Nẵng chủ yếu là những lô có kích thước chiều rộng từ 5 m trở lên, chỉ một số ít là có chiều rộng 4,5 m. Diện tích trung bình từ 90-120m2. Một vài vị trí có diện tích lớn hơn hoặc nhỏ hơn nhưng không nhiều.
 
