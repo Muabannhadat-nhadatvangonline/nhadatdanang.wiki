@@ -1,4 +1,5 @@
 Khu dân cư Bá Tùng 1 và 2 Đà Nẵng được xây dựng và hoàn thiện theo chính sách đền bù, giải tỏa của thành phố Đà Nẵng nhằm mục đích thực hiện đô thị hóa. Với quy mô lên đến 3500 lô đất, khu Bá Tùng Đà Nẵng đáp ứng đầy đủ các dịch vụ nhà ở, kinh doanh của người dân với mức giá khá phải chăng, đây là nơi được nhiều người dân có thu nhập trung bình lựa chọn làm nơi an cư lạc nghiệp.
+
 https://nhadatvangonline.com/wp-content/uploads/2018/03/b%C3%A1n-%C4%91%E1%BA%A5t-khu-d%C3%A2n-c%C6%B0-b%C3%A1-t%C3%B9ng-%C4%91%C3%A0-n%E1%BA%B5ng-1.jpg
 
 ## Khu Bá Tùng 1 & 2 đáp ứng đầy đủ các điều kiện sống cho người dân
@@ -14,6 +15,7 @@ Ngoài ra, cạnh khu dân cư còn có khu danh thắng Ngũ Hành Sơn làm đ
 Bá Tùng Đà Nẵng hoàn thành giai đoạn 1 năm 2009 trên diện tích 33 ha với 2000 lô đất tái định cư được cấp.
 
 Đến giai đoạn 2 cuối năm 2010, dự án được mở rộng thêm 43 ha với 23 block và có tổng cộng 1500 lô đất tái định cư.
+
 https://nhadatvangonline.com/wp-content/uploads/2018/03/b%C3%A1n-%C4%91%E1%BA%A5t-khu-d%C3%A2n-c%C6%B0-b%C3%A1-t%C3%B9ng-%C4%91%C3%A0-n%E1%BA%B5ng-2.jpg
 
 Giai đoạn tiếp theo, dự án mở rộng thêm khoảng 2000 lô đất nữa nhằm đáp ứng nhu cầu ngày càng cao cho người dân, đặc biệt là người dân với thu nhập trung bình.
@@ -24,4 +26,5 @@ Giai đoạn tiếp theo, dự án mở rộng thêm khoảng 2000 lô đất n�
 Điều đặc biệt nhất là dự án được quy hoạch gồm hồ điều tiết nước, nước ở đây được dẫn trực tiếp từ sông Vĩnh Diện. Hệ thống này có công suất đủ để đáp ứng để điều hòa không khí cho tất cả các hộ dân sinh sống trong khu vực.
 
 Với những giá trị, tiện ích cùng việc đầu tư chất lượng dự án, an toàn cho người dân, khu dân cư Bá Tùng Đà Nẵng là nơi phù hợp để chắp cánh cho mái ấm gia đình của người dân thu nhập thấp trên địa bàn thành phố đà Nẵng
+Xem thêm: 
 [https://nhadatvangonline.com/nha-dat-khu-dan-cu-ba-tung/](https://nhadatvangonline.com/nha-dat-khu-dan-cu-ba-tung/)
